@@ -92,7 +92,7 @@ button:hover{
 .x-account{
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 5px;
 }
 
 .x-account > img{
