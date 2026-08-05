@@ -75,28 +75,25 @@ button:hover{
 
 .link{
     text-align: start;
-    /* display: flex;
-    justify-content: space-around;
-    align-items: center;
-    flex-direction: column; */
     margin-left: 1.5rem;
-    /* gap: 5px; */
 }
 
 .location{
     display: flex;
+    align-items: center;
     gap: 5px;
 }
 .office{
     display: flex;
+    align-items: center;
     gap: 5px;
 }
 
 .x-account{
     display: flex;
+    align-items: center;
     gap: 10px;
 }
-
 
 .x-account > img{
     width: 20px;
